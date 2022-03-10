@@ -28,3 +28,6 @@ QEMUを使うときは、これをやろう「export DISPLAY=自分のPCのip:0.
 
 # 詰まった場所その5 edk2内のbuildできない。
 環境構築のtarget.txtを変更していなかった。
+
+# 詰まった場所その6 エミュレータでの確認方法
+デバッグされる「~/edk2/Build/MikanLoaderX64/DEBUG_CLANG38/X64」で、コマンド「~/osbook/devenv/run_qemu.sh Loader.efi」をする。
