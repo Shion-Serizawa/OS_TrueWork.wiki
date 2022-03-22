@@ -23,14 +23,14 @@ QEMUを使うときは、これをやろう「export DISPLAY=自分のPCのip:0.
 [環境構築-MIKAN OS](https://github.com/uchan-nos/mikanos-build)
 
 # 詰まった場所その4 edk2内のbuildコマンド
-「source edksetup.sh」をして、このファイルを読み込むことで使えるようになる<br>
+`source edksetup.sh`をして、このファイルを読み込むことで使えるようになる<br>
 なぜか初期化されたのかな？
 
 # 詰まった場所その5 edk2内のbuildできない。
 環境構築のtarget.txtを変更していなかった。
 
 # 詰まった場所その6 エミュレータでの確認方法
-デバッグされる「~/edk2/Build/MikanLoaderX64/DEBUG_CLANG38/X64」で、コマンド「~/osbook/devenv/run_qemu.sh Loader.efi」をする。
+デバッグされる`~/edk2/Build/MikanLoaderX64/DEBUG_CLANG38/X64`で、コマンド`~/osbook/devenv/run_qemu.sh Loader.efi`をする。
 
 # 詰まった場所その8 make
 MakeFileはその名前のまま作れば良いらしい。<br>
