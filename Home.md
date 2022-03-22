@@ -31,3 +31,7 @@ QEMUを使うときは、これをやろう「export DISPLAY=自分のPCのip:0.
 
 # 詰まった場所その6 エミュレータでの確認方法
 デバッグされる「~/edk2/Build/MikanLoaderX64/DEBUG_CLANG38/X64」で、コマンド「~/osbook/devenv/run_qemu.sh Loader.efi」をする。
+
+# 詰まった場所その8 make
+MakeFileはその名前のまま作れば良いらしい。<br>
+また、`source ~/osbook/devenv/buildenv.sh `をしないと、ライブラリのパスが通らないので、やらないといけない。
